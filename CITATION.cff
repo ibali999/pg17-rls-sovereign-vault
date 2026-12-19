@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you reference this multi-tenant isolation & AEAD vault architecture, please cite below."
+title: "Sovereign Multi-Tenant Isolation with PostgreSQL 17 FORCE Row-Level Security (RLS) & Tenant-AAD Bound AES-256-GCM Financial Vaults"
+type: software
+authors:
+  - family-names: "Al-Saeedi"
+    given-names: "Ibrahim Ali"
+    affiliation: "Al-Saeedi Soft & MedSoft Software"
+    website: "https://alsaeedisoft.com/ibrahim-alsaeedi/"
+repository-code: "https://github.com/ibali999/pg17-rls-sovereign-vault"
+url: "https://alsaeedisoft.com/engineering/multi-tenant-rls-cryptography/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-19"
