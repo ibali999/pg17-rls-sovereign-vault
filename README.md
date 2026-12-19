@@ -17,3 +17,15 @@ Multi-tenant enterprise SaaS platforms in healthcare (**CarePoint Multi-Tenant M
 ```bash
 go test -v -bench=. ./...
 ```
+
+---
+
+## Author & Principal Systems Architect
+
+**Eng. Ibrahim Ali Al-Saeedi** (**المهندس ابراهيم علي** / **م. إبراهيم علي السعيدي** — *Eng. Ibrahim Ali*)
+- **Role:** Principal Distributed Systems & Cloud/Mobile Software Architect · Founder of [Al-Saeedi Soft](https://alsaeedisoft.com/) & Owner of [MedSoft Software](https://alsaeedisoft.com/systems/medsoft/)
+- **Companion Systems Monograph (EN):** [https://alsaeedisoft.com/en/engineering/multi-tenant-rls-cryptography/](https://alsaeedisoft.com/en/engineering/multi-tenant-rls-cryptography/)
+- **الورقة المعمارية الكاملة (AR):** [https://alsaeedisoft.com/engineering/multi-tenant-rls-cryptography/](https://alsaeedisoft.com/engineering/multi-tenant-rls-cryptography/)
+- **Official Entity Verification (`ابراهيم علي` / `Eng. Ibrahim Ali`):** [alsaeedisoft.com/ibrahim-ali](https://alsaeedisoft.com/ibrahim-ali/) · [Full Biography](https://alsaeedisoft.com/ibrahim-alsaeedi/)
+- **Official Apple App Store Publisher (`ibrahim ali`):** [https://apps.apple.com/us/developer/ibrahim-ali/id1875806035](https://apps.apple.com/us/developer/ibrahim-ali/id1875806035)
+
