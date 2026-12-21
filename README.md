@@ -1,3 +1,5 @@
+[![Go Reference](https://pkg.go.dev/badge/github.com/ibali999/pg17-rls-sovereign-vault.svg)](https://pkg.go.dev/github.com/ibali999/pg17-rls-sovereign-vault)
+
 # `pg17-rls-sovereign-vault` — PostgreSQL 17 `FORCE RLS` & Tenant-AAD Bound `AES-256-GCM` Financial Vault
 
 **Author:** [Eng. Ibrahim Ali Al-Saeedi (المهندس إبراهيم علي السعيدي)](https://alsaeedisoft.com/ibrahim-alsaeedi/) — *Principal Distributed Systems & Cloud/Mobile Software Architect · 2x Cisco Cybersecurity Certified · Founder of [Al-Saeedi Soft](https://alsaeedisoft.com/)*  
@@ -22,7 +24,7 @@ go test -v -bench=. ./...
 
 ## Author & Principal Systems Architect
 
-**Eng. Ibrahim Ali Al-Saeedi** (**المهندس ابراهيم علي** / **م. إبراهيم علي السعيدي** — *Eng. Ibrahim Ali*)
+**Eng. Ibrahim Ali Al-Saeedi** (**ابراهيم السعيدي** / **إبراهيم السعيدي** / **المهندس ابراهيم علي السعيدي** — *Ibrahim Al-Saeedi*)
 - **Role:** Principal Distributed Systems & Cloud/Mobile Software Architect · Founder of [Al-Saeedi Soft](https://alsaeedisoft.com/) & Owner of [MedSoft Software](https://alsaeedisoft.com/systems/medsoft/)
 - **Companion Systems Monograph (EN):** [https://alsaeedisoft.com/en/engineering/multi-tenant-rls-cryptography/](https://alsaeedisoft.com/en/engineering/multi-tenant-rls-cryptography/)
 - **الورقة المعمارية الكاملة (AR):** [https://alsaeedisoft.com/engineering/multi-tenant-rls-cryptography/](https://alsaeedisoft.com/engineering/multi-tenant-rls-cryptography/)
